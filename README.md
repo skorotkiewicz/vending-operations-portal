@@ -1,8 +1,28 @@
-# Vending Operations Portal
+<p align="center">
+	<img src="static/brand/vending-operations-logo.png" alt="Vending Operations logo" width="180" />
+</p>
 
-This is a responsive operations portal for a vending business with passive, old-school machines. Employees physically count stock during service visits; the portal never claims live machine telemetry.
+<h1 align="center">Vending Operations Portal</h1>
+
+<p align="center">
+	A responsive operations portal for vending businesses with passive, old-school machines.
+</p>
+
+Employees physically count stock during service visits; the portal never claims live machine telemetry.
 
 It tracks cities, physical locations, multiple machines per location, location reserve stock, slot stock, product purchase/selling prices, refill planning, cash collection, issues, employee accounts, and immutable attributed audit history.
+
+## Portal preview
+
+### Fleet overview
+
+![Desktop fleet overview showing operational and financial priorities](static/screenshots/overview-desktop.png)
+
+### Mobile service workflow
+
+<p align="center">
+	<img src="static/screenshots/service-mobile.png" alt="Mobile physical count and refill workflow" width="390" />
+</p>
 
 ## Run locally without Cloudflare login
 
