@@ -1,0 +1,22 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "vending-operations-portal",
+	"main": ".svelte-kit/cloudflare/_worker.js",
+	"compatibility_date": "2026-07-16",
+	"compatibility_flags": ["nodejs_compat"],
+	"assets": {
+		"binding": "ASSETS",
+		"directory": ".svelte-kit/cloudflare"
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"migrations_dir": "./drizzle",
+			"remote": false
+
+			// "binding": "vending_operations",
+			// "database_name": "vending-operations",
+			// "database_id": "YOUR_D1_DATABASE_ID"
+		}
+	]
+}
