@@ -5,7 +5,8 @@
 <h1 align="center">Vending Operations Portal</h1>
 
 <p align="center">
-	A responsive operations portal for vending businesses with passive, old-school machines.
+  A responsive operations portal for vending businesses with passive, old-school machines.<br>
+	<strong>VOP</strong>, for short — vending operations, proven by physical counts.
 </p>
 
 Employees physically count stock during service visits; the portal never claims live machine telemetry.
