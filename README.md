@@ -22,11 +22,9 @@ It tracks cities, physical locations, multiple machines per location, location r
 
 <details>
 	<summary>View mobile service workflow</summary>
-
-    <p align="center">
-    	<img src="static/screenshots/service-mobile.png" alt="Mobile physical count and refill workflow" width="390" />
-    </p>
-
+	<p align="center">
+		<img src="static/screenshots/service-mobile.png" alt="Mobile physical count and refill workflow" width="390" />
+	</p>
 </details>
 
 ## Run locally without Cloudflare login
